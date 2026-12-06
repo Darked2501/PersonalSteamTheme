@@ -1,5 +1,12 @@
 @import url(global.css);
 /*
+& others
+*/
+.URLBarReplacement{
+  background-color: var(--main-bg-color) !important;
+}
+
+/*
 & Game list
 */
 ._3x1HklzyDs4TEjACrRO2tB ._1ijTaXJJA5YWl_fW2IxcaT {
@@ -31,6 +38,13 @@ body.QsvsRVwbsApgKt1MhM0fz:has(._1_yS5UP7el0aN4vntx3dx .wi0pDywRgOCxhG7OqQNaA) .
     background-color: var(--main-bg-color) !important;
     transition: all 0.2s ease-in-out;
 }
+.HomeBox {
+    border: 2px solid #CD6F85;
+  border-radius: 6px;
+}
+.GameListHomeAndSearch{
+  background-color: var(--main-bg-color) !important;
+}
 ._3x1HklzyDs4TEjACrRO2tB ._3pSPluBgf0NeR1kkCLWMhR:hover {
     background-color: var(--temp)!important;
 }
@@ -49,6 +63,8 @@ body.QsvsRVwbsApgKt1MhM0fz:has(._1_yS5UP7el0aN4vntx3dx .wi0pDywRgOCxhG7OqQNaA) .
 ._3x1HklzyDs4TEjACrRO2tB ._3pSPluBgf0NeR1kkCLWMhR._30KGSfPjPskFlnrSxBfkiK {
     background-color: var(--temp);
     transition: all 0.2s ease-in-out;
+  border: 2px solid #CD6F85;
+  border-radius: 6px;
 }
 ._3x1HklzyDs4TEjACrRO2tB ._3pSPluBgf0NeR1kkCLWMhR._30KGSfPjPskFlnrSxBfkiK:hover {
     background-color: var(--temp);
@@ -70,6 +86,9 @@ body.QsvsRVwbsApgKt1MhM0fz:has(._1_yS5UP7el0aN4vntx3dx .wi0pDywRgOCxhG7OqQNaA) .
     background-color: var(--main-bg-color);
   padding: 8px
 }
+.vCCmYvn9yQ_V8CpKupllU {
+  background-color: var(--search-bar-color) !important;
+}
 
 /*
 ! Dropdown
@@ -79,8 +98,15 @@ body.QsvsRVwbsApgKt1MhM0fz:has(._1_yS5UP7el0aN4vntx3dx .wi0pDywRgOCxhG7OqQNaA) .
     transition: all 0.2s ease-in-out;
     color: var(--nav-text-color);
 }
+._1ZS_xta5HMXzR8JgxDH6n7{
+    margin-top: 4px;
+    margin-bottom: 1px;
+}
 ._3x1HklzyDs4TEjACrRO2tB ._1ZS_xta5HMXzR8JgxDH6n7 ._2PF_m-I5yte3WnQhpcz8RC:hover {
     background-color: var(--search-bar-color);
+}
+.DropDown{
+  background-color: var(--search-bar-color) !important;
 }
 /*
 ! Linux/Recent/Ready
@@ -132,7 +158,6 @@ body.QsvsRVwbsApgKt1MhM0fz:has(._1_yS5UP7el0aN4vntx3dx .wi0pDywRgOCxhG7OqQNaA) .
     transition: all 0.2s ease-in-out;
 }
 ._3x1HklzyDs4TEjACrRO2tB ._20QAC4WMXm8qFE8waUT5oo ._12vo5L1hsNGdao6_ssuirS .DialogTextInputBase {
-    border: red;
     background-color: var(--search-bar-color);
     box-shadow: none;
     border-radius: 0 10px 10px 0;
@@ -146,19 +171,35 @@ body.QsvsRVwbsApgKt1MhM0fz:has(._1_yS5UP7el0aN4vntx3dx .wi0pDywRgOCxhG7OqQNaA) .
 }
 /** Filter */
 ._3x1HklzyDs4TEjACrRO2tB ._20QAC4WMXm8qFE8waUT5oo .vCCmYvn9yQ_V8CpKupllU {
-    background-color: var(--main-bg-color) !important;
+  border-radius:0px 10px 10px 0px;
+  background-color: var(--search-bar-color) !important;
+  border-left: 2px solid #CD6F85;
+  border-image: radial-gradient(circle, rgba(205, 111, 133, 1) 33%, rgba(8, 12, 22, 0.78) 100%) 1;
 }
 ._3x1HklzyDs4TEjACrRO2tB ._20QAC4WMXm8qFE8waUT5oo .vCCmYvn9yQ_V8CpKupllU:hover {
     background-color: var(--main-bg-color) !important;
 }
 ._20QAC4WMXm8qFE8waUT5oo {
     background-color: var(--main-bg-color) !important;
+    padding-bottom: 9px;
+    border-bottom: 2px solid #CD6F85;
+    border-image: radial-gradient(circle, rgba(205, 111, 133, 1) 33%, rgba(0, 0, 0, 0.78) 100%) 1;
+}
+/** Filter Menu */
+._170Npw5h84elypMSQ8zNDI{
+      background-color: var(--search-bar-color) !important;
+}
+.DialogDropDownMenu{
+   background-color: var(--search-bar-color) !important;
+   box-shadow: 0 10px 32px 0px rgba(0, 0, 0, .6705882353) !important;
+  background: #3d4450;
 }
 ._9sPoVBFyE_vE87mnZJ5aB{
   background-color: white !important;
 }
 ._3x1HklzyDs4TEjACrRO2tB {
   background-color: var(--main-bg-color) !important;
+  background-image: none !important;
 }
 .st-collection {
     margin: 0 0 6px 6px;
@@ -261,3 +302,64 @@ body.QsvsRVwbsApgKt1MhM0fz:has(._1_yS5UP7el0aN4vntx3dx .wi0pDywRgOCxhG7OqQNaA) .
     margin: 0;
     color: var(--nav-text-color)
 }
+
+/*
+! Game item title separator
+*/
+._2-O4ZG0KrnSrzISHBKctFQ span._2RggXvVkWMDvvxFegjtKso {
+    visibility: hidden;
+}
+
+/** Icon */
+._2-O4ZG0KrnSrzISHBKctFQ .ga1hyw11cdBVodrCAidPF ._3d_bT685lnWotXxgzKW6am.yDr03475kalWBTwAE-Rnw {
+    border-radius: 10px !important;
+}
+
+/*
+& Manage Download bar
+*/
+._1_yS5UP7el0aN4vntx3dx ._3vCzSrrXZzZjVJFZNg9SGu {
+    flex: unset;
+    padding: 12px;
+    background-color: var(--main-bg-color);
+    box-shadow:1px;
+}
+
+/*
+! Add a Game
+*/
+/** text */
+._3OhUxFVlQYr9W5ThxstR8k{
+  color: var(--nav-text-color) !important;
+}
+/** "+" icon */
+._1KrJ3sFAqPBN9mfpaNTU5F {
+  fill: var(--nav-text-color) !important;
+  stroke: var(--nav-text-color) !important;
+  color: var(--nav-text-color) !important;
+}
+
+._1KrJ3sFAqPBN9mfpaNTU5F:hover {
+  fill: white !important;
+  stroke: white !important;
+  color: white !important;
+}
+/*
+! Progress bar
+*/
+._1_yS5UP7el0aN4vntx3dx ._2_FomluqqgQ2Hx8ON3AVep .wi0pDywRgOCxhG7OqQNaA {
+    --color-progress-bar-foreground: var(--text-color);
+    --color-progress-bar-background: var(--main-bg-color);
+}
+
+/* User buttons */
+._3cykd-VfN_xBxf3Qxriccm ._2Lu3d-5qLmW4i19ysTt2jT:not(._3mGEzzp18imtSzGPkduedi) ._3yD46y5pd3zOGR7CzKs0mC {
+    font-size: 13px;
+    font-weight: 600;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    border-radius: var(--st-border-radius) !important;
+    transition: background-color 0.15s ease-in-out;
+}
+
+
