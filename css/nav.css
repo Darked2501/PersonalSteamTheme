@@ -29,3 +29,9 @@ Buttons
    stroke: var(--search-bar-color) ;
    color: var(--search-bar-color) ;
 }
+/* 
+Buttons top right
+*/
+.RootMenuButton div {
+  color: var(--nav-text-color) ;
+}

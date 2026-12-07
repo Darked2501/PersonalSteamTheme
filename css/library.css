@@ -356,4 +356,39 @@ body.QsvsRVwbsApgKt1MhM0fz:has(._1_yS5UP7el0aN4vntx3dx .wi0pDywRgOCxhG7OqQNaA) .
     transition: background-color 0.15s ease-in-out;
 }
 
-
+/* 
+Library Steam Page
+*/
+.LibraryHome {
+    background-image:none;
+    /*
+    background-size: cover; 
+    background-position: center
+    */
+    background-color: var(--search-bar-color) !important;
+}
+.DialogDropDown_CurrentDisplay{
+    color: var(--text-color) !important;
+    font-weight: 600;
+}
+._2W0O30CG0Q1UtW0Oq2-p6N{
+    background-color: var(--text-color) !important; 
+}
+.DialogDropDown_Arrow svg {
+    fill: var(--text-color) !important;
+}
+.AddedDate {
+    color: var(--nav-text-color) !important;
+}
+.PlayNextSubHead {
+    color: var(--nav-text-color) !important;
+}
+/* Hours Played */
+._1tBzypb5E2AwNuBuVns9Hl ._DialogInputContainer .DialogDropDown_CurrentDisplay {
+    color: var(--nav-text-color) !important;
+    font-weight: 400;
+}
+/* Whats new*/
+.UpdatesContainer{
+    display: none;
+}
