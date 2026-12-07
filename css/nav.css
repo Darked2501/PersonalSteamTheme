@@ -3,3 +3,29 @@
 {
     background-color: var(--main-bg-color);
 }
+.URLBarReplacement{
+  background-color: var(--main-bg-color) !important;
+}
+/* 
+Buttons 
+*/
+.MenuButton{
+  color: var(--nav-text-color) !important;
+}
+/* Button low bar */
+.MenuWrapper.Selected div::after {
+   background: var(--text-color) !important;
+}
+/* Text Color */
+.MenuWrapper.Selected div{
+   color: var(--text-color) !important;
+}
+
+.Arrow.Enabled{
+   stroke: rgb(205, 111, 133) ;
+   color: var(--text-color) ;
+}
+.Arrow.Disabled{
+   stroke: var(--search-bar-color) ;
+   color: var(--search-bar-color) ;
+}
